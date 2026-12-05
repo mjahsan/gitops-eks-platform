@@ -1,0 +1,12 @@
+module "networking" {
+  source = "./modules/networking"
+
+  project_name            = var.project_name
+  environment             = var.environment
+  vpc_cidr                = var.vpc_cidr
+  availability_zone_count = var.availability_zone_count
+  public_subnet_cidrs     = var.public_subnet_cidrs
+  private_subnet_cidrs    = var.private_subnet_cidrs
+
+  tags = local.common_tags
+}
